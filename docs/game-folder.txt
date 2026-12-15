@@ -1,0 +1,5 @@
+Pon aqui tu XAPK (o APK) de Among Us para Android, arm64. El nombre da igual.
+Al actualizar la app esta carpeta se reemplaza: vuelve a copiarlo.
+
+Put your Android Among Us XAPK (or APK), arm64, here. Any file name.
+This folder is replaced when the app updates: copy it again.
